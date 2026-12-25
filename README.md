@@ -342,7 +342,7 @@ Rampset runs 0.3: its API routes call `push`, `pull` and `opsByKind` on the
 journal over RPC, keyed by the account durable-auth signed in. It keeps what a
 sync library can't have — what its ops *mean*, and what applying one does to
 its database — and this package owns the transport. Try it at
-[liftlog.zackdesign.biz](https://liftlog.zackdesign.biz).
+[rampset.app](https://rampset.app).
 
 ## Prior art
 
